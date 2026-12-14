@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.smartpad'; compileSdk 35
+ defaultConfig { applicationId 'com.smartpad'; minSdk 28; targetSdk 32; versionCode 3; versionName '0.3' }
+}
